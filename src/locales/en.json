@@ -1,0 +1,281 @@
+{
+  "header": {
+    "home": "Home",
+    "mockTest": "Mock Test",
+    "login": "Login",
+    "attempts": "Attempt History",
+    "logout": "Logout"
+  },
+  "auth": {
+    "validation": {
+      "accountRequired": "Please enter your account",
+      "passwordMin": "Password must be at least 6 characters",
+      "firstNameRequired": "Please enter your first name",
+      "lastNameRequired": "Please enter your last name",
+      "invalidEmail": "Invalid email address",
+      "signupPasswordMin": "Password must be at least 8 characters",
+      "passwordConfirmationRequired": "Please confirm your password",
+      "passwordConfirmationMismatch": "Password confirmation does not match"
+    },
+    "login": {
+      "title": "Login",
+      "illustrationAlt": "Login illustration",
+      "accountLabel": "Account",
+      "accountPlaceholder": "Enter your account",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "forgotPassword": "Forgot password?",
+      "submit": "Login",
+      "submitting": "Logging in...",
+      "noAccount": "Don't have an account?",
+      "signupLink": "Sign up now",
+      "success": "Login successful!",
+      "errorFallback": "Login failed. Please check your credentials."
+    },
+    "signup": {
+      "title": "Sign up",
+      "subtitle": "Create a student account to start practicing.",
+      "illustrationAlt": "Signup illustration",
+      "lastNameLabel": "Last name",
+      "lastNamePlaceholder": "Enter your last name",
+      "firstNameLabel": "First name",
+      "firstNamePlaceholder": "Enter your first name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Enter your email",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Minimum 8 characters",
+      "passwordConfirmationLabel": "Confirm password",
+      "passwordConfirmationPlaceholder": "Re-enter your password",
+      "submit": "Create account",
+      "submitting": "Signing up...",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Login",
+      "success": "Sign up successful!",
+      "errorFallback": "Sign up failed. Please try again."
+    }
+  },
+  "common": {
+    "results": "results"
+  },
+  "hero": {
+    "title": "Master Your Exams with Confidence",
+    "subtitle": "Join thousands of students achieving their dream scores on the leading online mock test platform.",
+    "startMockTest": "Start Mock Test",
+    "exploreFeatures": "Explore Features",
+    "stats": {
+      "students": "Active Students",
+      "tests": "Mock Tests",
+      "questions": "Questions Bank"
+    }
+  },
+  "footer": {
+    "description": "The leading online exam preparation platform, helping you achieve high scores with a rich question bank and realistic mock tests.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "contact": "Contact",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "faq": "FAQ",
+    "copyright": "© 2024 GoLine. All rights reserved."
+  },
+  "featuredExams": {
+    "title": "Featured Exams",
+    "subtitle": "Challenge yourself with the latest realistic practice tests.",
+    "viewAll": "View all",
+    "questions": "questions",
+    "minutes": "minutes",
+    "takers": "takers",
+    "takeExam": "Take exam",
+    "free": "Free"
+  },
+  "features": {
+    "title": "Why Choose Our Platform?",
+    "subtitle": "A purpose-built platform designed to help you optimize study time and achieve your highest possible score.",
+    "bank": {
+      "title": "Diverse Exam Bank",
+      "desc": "Thousands of practice exams are updated continuously to match the structure of major real-world tests."
+    },
+    "interface": {
+      "title": "Real Exam Experience",
+      "desc": "The interface and timer closely simulate the actual test environment, helping you get used to exam pressure."
+    },
+    "grading": {
+      "title": "Instant Scoring & Explanations",
+      "desc": "See your score immediately after submission with detailed explanations for each question so you can improve quickly."
+    },
+    "analytics": {
+      "title": "Detailed Performance Reports",
+      "desc": "Track your scores, time spent, and learning progress across every test with clear and visual insights."
+    }
+  },
+  "howItWorks": {
+    "title": "Effective Preparation Roadmap",
+    "subtitle": "With just 4 simple steps, you are ready to conquer any exam.",
+    "steps": {
+      "step1": {
+        "title": "Create Account",
+        "desc": "Sign up for a free account in seconds to save all your learning progress."
+      },
+      "step2": {
+        "title": "Select Exam",
+        "desc": "Explore thousands of diverse practice tests in our realistic question bank."
+      },
+      "step3": {
+        "title": "Take the Test",
+        "desc": "Experience a real testing environment with time constraints that simulate the actual exam."
+      },
+      "step4": {
+        "title": "View Results & Analytics",
+        "desc": "Get your score instantly along with detailed analysis to fix your weaknesses promptly."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "What Our Students Say",
+    "subtitle": "Discover success stories from students who achieved high scores using our exam preparation platform."
+  },
+  "cta": {
+    "title": "Ready to Start Your Journey?",
+    "subtitle": "Join thousands of successful students today. Create a free account and take your first mock test.",
+    "primaryButton": "Get Started Now",
+    "secondaryButton": "Explore Exams"
+  },
+  "mockTestsPage": {
+    "title": "Mock Tests Library",
+    "subtitle": "Thousands of realistic mock tests to help you confidently conquer any exam.",
+    "loading": "Loading mock tests...",
+    "searchPlaceholder": "Search for tests...",
+    "selectSubject": "Select Subject",
+    "filterAll": "All",
+    "filterAllLevels": "All Levels",
+    "filterLevel": "Level",
+    "levelN1": "N1",
+    "levelN2": "N2",
+    "levelN3": "N3",
+    "levelN4": "N4",
+    "levelN5": "N5",
+    "startTest": "Start Test",
+    "viewDetails": "View Details",
+    "emptyTitle": "No tests found",
+    "emptySubtitle": "Try adjusting your search or filters.",
+    "columns": {
+      "level": "Level",
+      "testName": "Test Name",
+      "questions": "Questions",
+      "duration": "Duration",
+      "action": "Action"
+    }
+  },
+  "mockTestDetailPage": {
+    "loading": "Loading test details...",
+    "notFound": "Test not found.",
+    "backToList": "Back to list",
+    "title": "Test Information",
+    "startTest": "Start Test",
+    "fields": {
+      "testName": "Test Name",
+      "duration": "Duration",
+      "questions": "Questions",
+      "submissions": "Attempts"
+    },
+    "units": {
+      "minutes": "minutes",
+      "questions": "questions"
+    }
+  },
+  "attemptsPage": {
+    "title": "Attempt History",
+    "subtitle": "Review submitted attempts, scores, completion times, and reopen the result page whenever you need.",
+    "viewResult": "View Result",
+    "emptyTitle": "No attempts yet",
+    "emptySubtitle": "Your submitted mock test attempts will appear here.",
+    "statusSubmitted": "Submitted",
+    "statusExpired": "Expired",
+    "statusInProgress": "In Progress",
+    "meta": {
+      "questions": "Questions",
+      "answered": "Answered",
+      "duration": "Test Duration",
+      "startedAt": "Started"
+    },
+    "columns": {
+      "testName": "Test",
+      "score": "Score",
+      "correct": "Correct",
+      "timeSpent": "Time Spent",
+      "submittedAt": "Submitted At",
+      "action": "Action"
+    }
+  },
+  "attemptPage": {
+    "eyebrow": "Attempt Review",
+    "description": "Choose your answers, save changes, and submit your attempt on this page.",
+    "backToList": "Test List",
+    "questionLabel": "Question {{number}}.",
+    "questionMap": "Question Map",
+    "alerts": {
+      "expired": "This attempt has run out of time. The system has locked new answer-saving actions.",
+      "submitted": "This attempt has been submitted. You can only review the answers you selected.",
+      "redirecting": "Submission successful. You will be redirected to the result page in 3 seconds."
+    },
+    "summary": {
+      "answered": "Answered {{answered}}/{{total}} questions",
+      "pending": "{{count}} unsaved changes"
+    },
+    "actions": {
+      "save": "Save Answers",
+      "saveLoading": "Saving...",
+      "submit": "Submit Attempt",
+      "submitLoading": "Submitting...",
+      "redirectLoading": "Redirecting..."
+    },
+    "toasts": {
+      "noChanges": "There are no changes to save.",
+      "saveSuccess": "Answers saved successfully.",
+      "saveError": "Failed to save answers.",
+      "submitSuccess": "Submission successful. Redirecting to the result page in 3 seconds.",
+      "submitError": "Failed to submit attempt."
+    }
+  },
+  "attemptResultPage": {
+    "eyebrow": "Attempt Result",
+    "description": "Review your selected answers, the correct answers, and the outcome for each question.",
+    "backToList": "Test List",
+    "questionLabel": "Question {{number}}.",
+    "questionMap": "Question Map",
+    "summary": {
+      "score": "Score",
+      "correct": "Correct",
+      "timeSpent": "Time Spent",
+      "submittedAt": "Submitted At"
+    },
+    "status": {
+      "correct": "Correct",
+      "incorrect": "Incorrect",
+      "unanswered": "Unanswered"
+    },
+    "answer": {
+      "selected": "Your answer",
+      "correct": "Correct answer",
+      "unanswered": "Not answered"
+    },
+    "meta": {
+      "startedAt": "Started",
+      "answered": "Answered",
+      "answeredValue": "{{answered}}/{{total}} questions"
+    },
+    "duration": {
+      "hours": "{{hours}}h {{minutes}}m {{seconds}}s",
+      "minutes": "{{minutes}}m {{seconds}}s",
+      "seconds": "{{seconds}}s"
+    }
+  },
+  "attemptTimer": {
+    "submitted": "Submitted",
+    "expired": "Time is up",
+    "remaining": "Time Remaining"
+  }
+}

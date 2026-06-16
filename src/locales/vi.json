@@ -1,0 +1,281 @@
+{
+  "header": {
+    "home": "Trang chủ",
+    "mockTest": "Thi thử",
+    "login": "Đăng nhập",
+    "attempts": "Lịch sử làm bài",
+    "logout": "Đăng xuất"
+  },
+  "auth": {
+    "validation": {
+      "accountRequired": "Vui lòng nhập tài khoản",
+      "passwordMin": "Mật khẩu phải có ít nhất 6 ký tự",
+      "firstNameRequired": "Vui lòng nhập tên",
+      "lastNameRequired": "Vui lòng nhập họ",
+      "invalidEmail": "Email không hợp lệ",
+      "signupPasswordMin": "Mật khẩu phải có ít nhất 8 ký tự",
+      "passwordConfirmationRequired": "Vui lòng nhập xác nhận mật khẩu",
+      "passwordConfirmationMismatch": "Mật khẩu xác nhận không khớp"
+    },
+    "login": {
+      "title": "Đăng nhập",
+      "illustrationAlt": "Hình minh họa đăng nhập",
+      "accountLabel": "Tài khoản",
+      "accountPlaceholder": "Nhập tài khoản",
+      "passwordLabel": "Mật khẩu",
+      "passwordPlaceholder": "Nhập mật khẩu",
+      "forgotPassword": "Quên mật khẩu?",
+      "submit": "Đăng nhập",
+      "submitting": "Đang đăng nhập...",
+      "noAccount": "Chưa có tài khoản?",
+      "signupLink": "Đăng ký ngay",
+      "success": "Đăng nhập thành công!",
+      "errorFallback": "Đăng nhập thất bại. Vui lòng kiểm tra lại."
+    },
+    "signup": {
+      "title": "Đăng ký",
+      "subtitle": "Tạo tài khoản học sinh để bắt đầu luyện thi.",
+      "illustrationAlt": "Hình minh họa đăng ký",
+      "lastNameLabel": "Họ",
+      "lastNamePlaceholder": "Nhập họ",
+      "firstNameLabel": "Tên",
+      "firstNamePlaceholder": "Nhập tên",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Nhập email",
+      "passwordLabel": "Mật khẩu",
+      "passwordPlaceholder": "Tối thiểu 8 ký tự",
+      "passwordConfirmationLabel": "Xác nhận mật khẩu",
+      "passwordConfirmationPlaceholder": "Nhập lại mật khẩu",
+      "submit": "Tạo tài khoản",
+      "submitting": "Đang đăng ký...",
+      "hasAccount": "Đã có tài khoản?",
+      "loginLink": "Đăng nhập",
+      "success": "Đăng ký thành công!",
+      "errorFallback": "Đăng ký thất bại. Vui lòng thử lại."
+    }
+  },
+  "common": {
+    "results": "kết quả"
+  },
+  "hero": {
+    "title": "Chinh phục kỳ thi với sự tự tin",
+    "subtitle": "Hàng ngàn học viên đã đạt được điểm số mơ ước trên nền tảng thi thử trực tuyến hàng đầu của chúng tôi.",
+    "startMockTest": "Bắt đầu thi thử",
+    "exploreFeatures": "Khám phá tính năng",
+    "stats": {
+      "students": "Học viên tích cực",
+      "tests": "Đề thi thử",
+      "questions": "Câu hỏi"
+    }
+  },
+  "footer": {
+    "description": "Nền tảng luyện thi trực tuyến.",
+    "quickLinks": "Liên kết nhanh",
+    "legal": "Pháp lý",
+    "contact": "Liên hệ",
+    "address": "Địa chỉ",
+    "phone": "Điện thoại",
+    "email": "Email",
+    "privacyPolicy": "Chính sách bảo mật",
+    "termsOfService": "Điều khoản dịch vụ",
+    "faq": "Câu hỏi thường gặp",
+    "copyright": "© 2026 GoLine."
+  },
+  "featuredExams": {
+    "title": "Kỳ thi nổi bật",
+    "subtitle": "Thử sức với các bộ đề thi sát thực tế được cập nhật mới nhất.",
+    "viewAll": "Xem tất cả",
+    "questions": "câu hỏi",
+    "minutes": "phút",
+    "takers": "lượt thi",
+    "takeExam": "Thi ngay",
+    "free": "Miễn phí"
+  },
+  "features": {
+    "title": "Tại sao chọn hệ thống của chúng tôi?",
+    "subtitle": "Nền tảng được thiết kế chuyên biệt để giúp bạn tối ưu hóa thời gian ôn tập và đạt điểm số cao nhất.",
+    "bank": {
+      "title": "Ngân hàng đề thi đa dạng",
+      "desc": "Hàng ngàn đề thi được cập nhật liên tục, bám sát cấu trúc đề thi thực tế của các kỳ thi lớn."
+    },
+    "interface": {
+      "title": "Trải nghiệm thi như thật",
+      "desc": "Giao diện và thời gian làm bài mô phỏng 100% môi trường thi thực tế, giúp bạn làm quen áp lực phòng thi."
+    },
+    "grading": {
+      "title": "Chấm điểm & Giải thích ngay",
+      "desc": "Biết điểm ngay sau khi nộp bài kèm theo giải thích chi tiết từng câu hỏi giúp rút kinh nghiệm nhanh chóng."
+    },
+    "analytics": {
+      "title": "Báo cáo kết quả chi tiết",
+      "desc": "Thống kê điểm số, thời gian làm bài và theo dõi tiến độ học tập của bạn qua từng bài thi một cách trực quan."
+    }
+  },
+  "howItWorks": {
+    "title": "Lộ trình ôn thi hiệu quả",
+    "subtitle": "Chỉ với 4 bước đơn giản, bạn đã sẵn sàng chinh phục mọi kỳ thi.",
+    "steps": {
+      "step1": {
+        "title": "Tạo tài khoản",
+        "desc": "Đăng ký tài khoản miễn phí chỉ trong vài giây để lưu trữ toàn bộ tiến độ học tập của bạn."
+      },
+      "step2": {
+        "title": "Chọn đề thi",
+        "desc": "Khám phá hàng ngàn đề thi phong phú trong ngân hàng câu hỏi bám sát thực tế."
+      },
+      "step3": {
+        "title": "Làm bài thi",
+        "desc": "Trải nghiệm không gian thi thật với áp lực thời gian mô phỏng chính xác kỳ thi chính thức."
+      },
+      "step4": {
+        "title": "Xem kết quả & Giải thích",
+        "desc": "Nhận điểm số ngay lập tức cùng với phân tích chi tiết để khắc phục điểm yếu kịp thời."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Học viên nói gì về chúng tôi",
+    "subtitle": "Khám phá câu chuyện thành công từ những học viên đã đạt điểm cao nhờ nền tảng ôn thi của chúng tôi."
+  },
+  "cta": {
+    "title": "Bạn Đã Sẵn Sàng Bắt Đầu?",
+    "subtitle": "Gia nhập cộng đồng hàng ngàn học viên thành công. Tạo tài khoản miễn phí và làm bài thi thử đầu tiên ngay hôm nay.",
+    "primaryButton": "Bắt đầu ngay",
+    "secondaryButton": "Khám phá đề thi"
+  },
+  "mockTestsPage": {
+    "title": "Kho Đề Thi Thử",
+    "subtitle": "Hàng ngàn đề thi sát với thực tế giúp bạn tự tin chinh phục mọi kỳ thi.",
+    "loading": "Đang tải danh sách đề thi...",
+    "searchPlaceholder": "Tìm kiếm đề thi...",
+    "selectSubject": "Chọn môn học",
+    "filterAll": "Tất cả",
+    "filterAllLevels": "Tất cả cấp độ",
+    "filterLevel": "Cấp độ",
+    "levelN1": "N1",
+    "levelN2": "N2",
+    "levelN3": "N3",
+    "levelN4": "N4",
+    "levelN5": "N5",
+    "startTest": "Bắt đầu thi",
+    "viewDetails": "Xem chi tiết",
+    "emptyTitle": "Không tìm thấy đề thi",
+    "emptySubtitle": "Hãy thử điều chỉnh từ khóa tìm kiếm hoặc bộ lọc.",
+    "columns": {
+      "level": "Cấp độ",
+      "testName": "Tên đề",
+      "questions": "Số câu",
+      "duration": "Thời lượng",
+      "action": "Thao tác"
+    }
+  },
+  "mockTestDetailPage": {
+    "loading": "Đang tải đề thi...",
+    "notFound": "Không tìm thấy đề thi.",
+    "backToList": "Quay lại danh sách",
+    "title": "Thông tin đề thi",
+    "startTest": "Bắt đầu làm bài",
+    "fields": {
+      "testName": "Tên đề",
+      "duration": "Thời gian",
+      "questions": "Số câu hỏi",
+      "submissions": "Số lượt làm bài"
+    },
+    "units": {
+      "minutes": "phút",
+      "questions": "câu"
+    }
+  },
+  "attemptsPage": {
+    "title": "Lịch sử làm bài",
+    "subtitle": "Theo dõi các lượt làm bài đã nộp, xem điểm số, thời gian hoàn thành và mở lại trang kết quả bất cứ lúc nào.",
+    "viewResult": "Xem kết quả",
+    "emptyTitle": "Chưa có lượt làm bài nào",
+    "emptySubtitle": "Sau khi nộp bài thi thử, kết quả của bạn sẽ xuất hiện tại đây.",
+    "statusSubmitted": "Đã nộp",
+    "statusExpired": "Hết hạn",
+    "statusInProgress": "Đang làm",
+    "meta": {
+      "questions": "Số câu",
+      "answered": "Đã trả lời",
+      "duration": "Thời lượng đề",
+      "startedAt": "Bắt đầu"
+    },
+    "columns": {
+      "testName": "Bài thi",
+      "score": "Điểm",
+      "correct": "Đúng",
+      "timeSpent": "Thời gian làm",
+      "submittedAt": "Nộp lúc",
+      "action": "Thao tác"
+    }
+  },
+  "attemptPage": {
+    "eyebrow": "Xem lại bài làm",
+    "description": "Chọn đáp án, lưu thay đổi và nộp bài ngay trên trang này.",
+    "backToList": "Danh sách đề thi",
+    "questionLabel": "Câu {{number}}.",
+    "questionMap": "Bản đồ câu hỏi",
+    "alerts": {
+      "expired": "Bài làm đã hết thời gian. Hệ thống đã khóa thao tác lưu câu trả lời mới.",
+      "submitted": "Bài làm đã được nộp. Bạn chỉ có thể xem lại đáp án đã chọn.",
+      "redirecting": "Nộp bài thành công. Hệ thống sẽ chuyển sang trang kết quả sau 3 giây."
+    },
+    "summary": {
+      "answered": "Đã trả lời {{answered}}/{{total}} câu",
+      "pending": "{{count}} thay đổi chưa lưu"
+    },
+    "actions": {
+      "save": "Lưu câu trả lời",
+      "saveLoading": "Đang lưu...",
+      "submit": "Nộp bài",
+      "submitLoading": "Đang nộp bài...",
+      "redirectLoading": "Đang chuyển trang..."
+    },
+    "toasts": {
+      "noChanges": "Không có thay đổi để lưu.",
+      "saveSuccess": "Đã lưu câu trả lời.",
+      "saveError": "Lưu câu trả lời thất bại.",
+      "submitSuccess": "Nộp bài thành công. Đang chuyển sang trang kết quả trong 3 giây.",
+      "submitError": "Nộp bài thất bại."
+    }
+  },
+  "attemptResultPage": {
+    "eyebrow": "Kết quả bài làm",
+    "description": "Xem lại đáp án đã chọn, đáp án đúng và kết quả từng câu hỏi.",
+    "backToList": "Danh sách đề thi",
+    "questionLabel": "Câu {{number}}.",
+    "questionMap": "Bản đồ câu hỏi",
+    "summary": {
+      "score": "Điểm",
+      "correct": "Đúng",
+      "timeSpent": "Thời gian làm",
+      "submittedAt": "Nộp bài lúc"
+    },
+    "status": {
+      "correct": "Chính xác",
+      "incorrect": "Sai",
+      "unanswered": "Bỏ trống"
+    },
+    "answer": {
+      "selected": "Bạn chọn",
+      "correct": "Đáp án đúng",
+      "unanswered": "Chưa trả lời"
+    },
+    "meta": {
+      "startedAt": "Bắt đầu",
+      "answered": "Đã trả lời",
+      "answeredValue": "{{answered}}/{{total}} câu"
+    },
+    "duration": {
+      "hours": "{{hours}}h {{minutes}}m {{seconds}}s",
+      "minutes": "{{minutes}}m {{seconds}}s",
+      "seconds": "{{seconds}}s"
+    }
+  },
+  "attemptTimer": {
+    "submitted": "Đã nộp bài",
+    "expired": "Hết thời gian",
+    "remaining": "Thời gian còn lại"
+  }
+}

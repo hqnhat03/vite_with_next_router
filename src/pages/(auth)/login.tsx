@@ -1,3 +1,2 @@
-export default function Login() {
-  return <h1>Login</h1>
-}
+import LoginPage from "@/features/auth/pages/login-page";
+export default LoginPage;

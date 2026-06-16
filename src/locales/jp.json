@@ -1,0 +1,281 @@
+{
+  "header": {
+    "home": "ホーム",
+    "mockTest": "模擬試験",
+    "login": "ログイン",
+    "attempts": "受験履歴",
+    "logout": "ログアウト"
+  },
+  "auth": {
+    "validation": {
+      "accountRequired": "アカウントを入力してください",
+      "passwordMin": "パスワードは6文字以上で入力してください",
+      "firstNameRequired": "名を入力してください",
+      "lastNameRequired": "姓を入力してください",
+      "invalidEmail": "メールアドレスの形式が正しくありません",
+      "signupPasswordMin": "パスワードは8文字以上で入力してください",
+      "passwordConfirmationRequired": "確認用パスワードを入力してください",
+      "passwordConfirmationMismatch": "確認用パスワードが一致しません"
+    },
+    "login": {
+      "title": "ログイン",
+      "illustrationAlt": "ログイン用イラスト",
+      "accountLabel": "アカウント",
+      "accountPlaceholder": "アカウントを入力",
+      "passwordLabel": "パスワード",
+      "passwordPlaceholder": "パスワードを入力",
+      "forgotPassword": "パスワードをお忘れですか？",
+      "submit": "ログイン",
+      "submitting": "ログイン中...",
+      "noAccount": "アカウントをお持ちではありませんか？",
+      "signupLink": "今すぐ登録",
+      "success": "ログインに成功しました！",
+      "errorFallback": "ログインに失敗しました。認証情報をご確認ください。"
+    },
+    "signup": {
+      "title": "新規登録",
+      "subtitle": "学習を始めるために受講生アカウントを作成してください。",
+      "illustrationAlt": "登録用イラスト",
+      "lastNameLabel": "姓",
+      "lastNamePlaceholder": "姓を入力",
+      "firstNameLabel": "名",
+      "firstNamePlaceholder": "名を入力",
+      "emailLabel": "メール",
+      "emailPlaceholder": "メールアドレスを入力",
+      "passwordLabel": "パスワード",
+      "passwordPlaceholder": "8文字以上で入力",
+      "passwordConfirmationLabel": "パスワード確認",
+      "passwordConfirmationPlaceholder": "もう一度パスワードを入力",
+      "submit": "アカウントを作成",
+      "submitting": "登録中...",
+      "hasAccount": "すでにアカウントをお持ちですか？",
+      "loginLink": "ログイン",
+      "success": "登録に成功しました！",
+      "errorFallback": "登録に失敗しました。もう一度お試しください。"
+    }
+  },
+  "common": {
+    "results": "件"
+  },
+  "hero": {
+    "title": "自信を持って試験に合格しよう",
+    "subtitle": "何千人もの学生がトップクラスのオンライン模擬試験プラットフォームで目標スコアを達成しています。",
+    "startMockTest": "模擬試験を始める",
+    "exploreFeatures": "機能を見る",
+    "stats": {
+      "students": "アクティブな学生",
+      "tests": "模擬試験",
+      "questions": "問題バンク"
+    }
+  },
+  "footer": {
+    "description": "豊富な問題バンクと実践的な模擬試験で、試験での高得点獲得をサポートする主要なオンライン試験対策プラットフォーム。",
+    "quickLinks": "クイックリンク",
+    "legal": "法的情報",
+    "contact": "お問い合わせ",
+    "address": "住所",
+    "phone": "電話番号",
+    "email": "メール",
+    "privacyPolicy": "プライバシーポリシー",
+    "termsOfService": "利用規約",
+    "faq": "よくある質問",
+    "copyright": "© 2024 GoLine. 無断複写・転載を禁じます。"
+  },
+  "featuredExams": {
+    "title": "注目の試験",
+    "subtitle": "最新の実践的な模擬試験に挑戦しましょう。",
+    "viewAll": "すべて見る",
+    "questions": "質問",
+    "minutes": "分",
+    "takers": "受験者",
+    "takeExam": "受験する",
+    "free": "無料"
+  },
+  "features": {
+    "title": "なぜ私たちのプラットフォームを選ぶのですか？",
+    "subtitle": "学習時間を最適化し、最高のスコアを目指せるように設計された専用プラットフォームです。",
+    "bank": {
+      "title": "豊富な試験問題バンク",
+      "desc": "主要な本試験の出題構成に沿った数千の模擬試験を継続的に更新しています。"
+    },
+    "interface": {
+      "title": "本番さながらの受験体験",
+      "desc": "画面構成と制限時間は実際の試験環境を高い精度で再現しており、本番の緊張感に慣れることができます。"
+    },
+    "grading": {
+      "title": "即時採点と解説",
+      "desc": "提出後すぐにスコアを確認でき、各問題の詳しい解説も表示されるため、素早く復習できます。"
+    },
+    "analytics": {
+      "title": "詳細な学習レポート",
+      "desc": "スコア、解答時間、学習の進捗をテストごとに分かりやすく可視化して追跡できます。"
+    }
+  },
+  "howItWorks": {
+    "title": "効果的な試験対策の道筋",
+    "subtitle": "わずか4つの簡単なステップで、あらゆる試験を制覇する準備が整います。",
+    "steps": {
+      "step1": {
+        "title": "アカウントを作成",
+        "desc": "わずか数秒で無料アカウントを登録し、学習の進捗をすべて保存します。"
+      },
+      "step2": {
+        "title": "試験を選択",
+        "desc": "実践的な問題バンクから数千の多様な模擬試験を探しましょう。"
+      },
+      "step3": {
+        "title": "試験を受ける",
+        "desc": "実際の試験を正確に模倣した制限時間付きのリアルな試験環境を体験してください。"
+      },
+      "step4": {
+        "title": "結果と分析を見る",
+        "desc": "スコアをすぐに受け取り、弱点を迅速に克服するための詳細な分析を得ます。"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "受講生の声",
+    "subtitle": "私たちの試験対策プラットフォームを利用して高得点を達成した学生の成功事例をご覧ください。"
+  },
+  "cta": {
+    "title": "学習を始める準備はできましたか？",
+    "subtitle": "成功を収めた何千人もの学生のコミュニティに参加しましょう。無料アカウントを作成して、最初の模擬試験を受けてください。",
+    "primaryButton": "今すぐ始める",
+    "secondaryButton": "試験を探す"
+  },
+  "mockTestsPage": {
+    "title": "模擬試験ライブラリ",
+    "subtitle": "あらゆる試験に自信を持って挑戦するための数千のリアルな模擬試験。",
+    "loading": "模擬試験一覧を読み込み中...",
+    "searchPlaceholder": "試験を検索...",
+    "selectSubject": "科目を選択",
+    "filterAll": "すべて",
+    "filterAllLevels": "すべてのレベル",
+    "filterLevel": "レベル",
+    "levelN1": "N1",
+    "levelN2": "N2",
+    "levelN3": "N3",
+    "levelN4": "N4",
+    "levelN5": "N5",
+    "startTest": "テスト開始",
+    "viewDetails": "詳細を見る",
+    "emptyTitle": "試験が見つかりません",
+    "emptySubtitle": "検索条件またはフィルターを調整してみてください。",
+    "columns": {
+      "level": "レベル",
+      "testName": "試験名",
+      "questions": "問題数",
+      "duration": "時間",
+      "action": "操作"
+    }
+  },
+  "mockTestDetailPage": {
+    "loading": "試験詳細を読み込み中...",
+    "notFound": "試験が見つかりません。",
+    "backToList": "一覧に戻る",
+    "title": "試験情報",
+    "startTest": "受験を開始",
+    "fields": {
+      "testName": "試験名",
+      "duration": "時間",
+      "questions": "問題数",
+      "submissions": "受験回数"
+    },
+    "units": {
+      "minutes": "分",
+      "questions": "問"
+    }
+  },
+  "attemptsPage": {
+    "title": "受験履歴",
+    "subtitle": "提出済みの受験履歴、スコア、所要時間を確認し、いつでも結果ページを開き直せます。",
+    "viewResult": "結果を見る",
+    "emptyTitle": "受験履歴がありません",
+    "emptySubtitle": "模擬試験を提出すると、ここに結果が表示されます。",
+    "statusSubmitted": "提出済み",
+    "statusExpired": "期限切れ",
+    "statusInProgress": "進行中",
+    "meta": {
+      "questions": "問題数",
+      "answered": "回答済み",
+      "duration": "制限時間",
+      "startedAt": "開始"
+    },
+    "columns": {
+      "testName": "試験",
+      "score": "点数",
+      "correct": "正解",
+      "timeSpent": "所要時間",
+      "submittedAt": "提出日時",
+      "action": "操作"
+    }
+  },
+  "attemptPage": {
+    "eyebrow": "解答の確認",
+    "description": "このページで解答を選択し、変更を保存して、そのまま提出できます。",
+    "backToList": "試験一覧",
+    "questionLabel": "第{{number}}問.",
+    "questionMap": "問題マップ",
+    "alerts": {
+      "expired": "制限時間が終了しました。システムにより新しい解答の保存操作はロックされています。",
+      "submitted": "この受験は提出済みです。選択した解答のみ確認できます。",
+      "redirecting": "提出に成功しました。3秒後に結果ページへ移動します。"
+    },
+    "summary": {
+      "answered": "{{total}}問中{{answered}}問に回答済み",
+      "pending": "未保存の変更 {{count}} 件"
+    },
+    "actions": {
+      "save": "解答を保存",
+      "saveLoading": "保存中...",
+      "submit": "提出する",
+      "submitLoading": "提出中...",
+      "redirectLoading": "移動中..."
+    },
+    "toasts": {
+      "noChanges": "保存する変更はありません。",
+      "saveSuccess": "解答を保存しました。",
+      "saveError": "解答の保存に失敗しました。",
+      "submitSuccess": "提出に成功しました。3秒後に結果ページへ移動します。",
+      "submitError": "提出に失敗しました。"
+    }
+  },
+  "attemptResultPage": {
+    "eyebrow": "受験結果",
+    "description": "選択した解答、正答、各問題の結果を確認できます。",
+    "backToList": "試験一覧",
+    "questionLabel": "第{{number}}問.",
+    "questionMap": "問題マップ",
+    "summary": {
+      "score": "点数",
+      "correct": "正解",
+      "timeSpent": "所要時間",
+      "submittedAt": "提出日時"
+    },
+    "status": {
+      "correct": "正解",
+      "incorrect": "不正解",
+      "unanswered": "未回答"
+    },
+    "answer": {
+      "selected": "あなたの解答",
+      "correct": "正答",
+      "unanswered": "未回答"
+    },
+    "meta": {
+      "startedAt": "開始",
+      "answered": "回答済み",
+      "answeredValue": "{{total}}問中{{answered}}問"
+    },
+    "duration": {
+      "hours": "{{hours}}時間 {{minutes}}分 {{seconds}}秒",
+      "minutes": "{{minutes}}分 {{seconds}}秒",
+      "seconds": "{{seconds}}秒"
+    }
+  },
+  "attemptTimer": {
+    "submitted": "提出済み",
+    "expired": "時間切れ",
+    "remaining": "残り時間"
+  }
+}

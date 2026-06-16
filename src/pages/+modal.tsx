@@ -14,7 +14,7 @@ export default function Welcome() {
     >
       <div style={{ position: 'absolute', inset: 0, zIndex: -1 }} onClick={handleClose} />
       <div style={{ background: 'white', padding: 40, height: 300, width: 600 }}>
-        <h2>Global Modal!</h2>
+        <h2 className="text-red-500">Global Modal!</h2>
         <p>Current pathname: {location.pathname}</p>
 
         <button onClick={() => modals.close()}>Close</button>
